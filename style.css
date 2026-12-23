@@ -1,0 +1,184 @@
+/* General page styling */
+
+body {
+    background-color: #10251C;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: white;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+
+/* Main heading */
+
+h1 {
+    color: #FFD166;
+    font-size: 42px;
+    margin-bottom: 40px;
+}
+
+
+/* Question heading */
+
+h2 {
+    color: #FFD166;
+    font-size: 28px;
+}
+
+
+/* Question text */
+
+#questionText {
+    font-size: 22px;
+    margin: 25px 0;
+}
+
+
+/* General button styling */
+
+button {
+    background-color: #C62828;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    margin: 8px;
+    transition: 0.3s;
+}
+
+
+/* Button hover effect */
+
+button:hover {
+    background-color: #E53935;
+    transform: scale(1.04);
+}
+
+
+/* Answer options */
+
+#optionsContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin: 25px auto;
+}
+
+
+/* Individual answer buttons */
+
+.option-btn {
+    width: 320px;
+    max-width: 90%;
+    background-color: #24543D;
+    border: 2px solid #FFD166;
+}
+
+
+/* Selected answer */
+
+.option-btn.selected {
+    background-color: #D6A52A;
+    color: #10251C;
+    font-weight: bold;
+}
+
+
+/* Disabled buttons */
+
+button:disabled {
+    background-color: #555555;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* Previous and Next buttons */
+
+#prevBtn,
+#nextBtn {
+    min-width: 130px;
+}
+
+
+/* Welcome and result screens */
+
+#welcomeScreen,
+#resultScreen {
+    margin-top: 35px;
+}
+
+
+/* Progress bar background */
+
+.progress-container {
+    width: 80%;
+    max-width: 600px;
+    height: 16px;
+    background-color: #52665A;
+    border-radius: 20px;
+    margin: 25px auto;
+    overflow: hidden;
+}
+
+
+/* Progress bar */
+
+#progressBar {
+    width: 10%;
+    height: 16px;
+    background-color: #FFD166;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+
+/* Answer review cards */
+
+.review-item {
+    background-color: #24543D;
+    padding: 15px;
+    margin: 15px auto;
+    max-width: 600px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+
+/* Correct answer styling */
+
+.correct-answer {
+    color: #7CFC98;
+    font-weight: bold;
+}
+
+
+/* Incorrect answer styling */
+
+.wrong-answer {
+    color: #FF7777;
+    font-weight: bold;
+}
+
+
+/* Mobile screen styling */
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 29px;
+    }
+
+    #questionText {
+        font-size: 18px;
+    }
+
+    .option-btn {
+        width: 90%;
+    }
+
+}

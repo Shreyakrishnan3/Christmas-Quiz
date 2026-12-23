@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Christmas Quiz Challenge</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>🎄 Christmas Quiz Challenge 🎄</h1>
+
+    <!-- Welcome Screen -->
+
+    <div id="welcomeScreen">
+
+        <p>Welcome to our Christmas Quiz!</p>
+
+        <p>Test your Christmas knowledge!</p>
+
+        <button id="startBtn">Start Quiz</button>
+
+    </div>
+
+
+    <!-- Quiz Screen -->
+
+    <div id="quizArea" style="display: none;">
+
+        <div class="progress-container">
+            <div id="progressBar"></div>
+        </div>
+
+        <h2 id="questionNumber">Question 1</h2>
+
+        <p id="questionText"></p>
+
+        <div id="optionsContainer"></div>
+
+        <br>
+
+        <button id="prevBtn">Previous</button>
+
+        <button id="nextBtn">Next</button>
+
+    </div>
+
+
+    <!-- Result Screen -->
+
+    <div id="resultScreen" style="display: none;">
+
+        <h2>🎉 Quiz Completed! 🎉</h2>
+
+        <p id="finalScore"></p>
+
+        <button id="reviewBtn">Review Answers</button>
+
+        <button id="restartBtn">Play Again</button>
+
+        <div id="reviewContainer"></div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
